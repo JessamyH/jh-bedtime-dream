@@ -7,7 +7,7 @@
 
 [![JH Bedtime Dream homepage with four illustrated story covers and their ribbon bookmarks](images/home.png)](https://dream.jessamyh.com/)
 
-What if you could step inside a picture book and stay for a few minutes? That little wish became JH Bedtime Dream, a collection of nine illustrated stories you can play at your own pace.
+What if you could step inside a picture book and stay for a few minutes? That little wish became JH Bedtime Dream, a growing collection of illustrated stories you can play at your own pace.
 
 ## Three stories to explore
 
