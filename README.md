@@ -17,15 +17,17 @@ What if you could step inside a picture book and stay for a few minutes? That li
   <img src="images/rainy-night-record-shop.png" width="32%" alt="Rainy Night Record Shop on mobile, with a turntable and four sounds to preview">
 </p>
 
-**Ghost Café** · A little ghost in a postman's cap has stopped by. Where would he like to sit, and what would he like to drink?
+**Ghost Café** · A little ghost in a postman's cap has stopped by. Listen for hints about where he'd like to sit and what he'd like to drink, then lend him a hand with a small favour.
 
-**Fox Post Office** · Three letters, no names, and a fox who can barely keep his eyes open. Somewhere in each note is a clue to its destination.
+**Fox Post Office** · Three letters, no names, and a fox who can barely keep his eyes open. Work out who each letter is for, then follow the street guide to the right door.
 
 **Rainy Night Record Shop** · A customer remembers the sound of walking home in the rain. Can you put that evening on a record?
 
 ## Inside the picture book
 
-The covers hold still until you step inside. Then a lamp glows, a record turns, and the room begins to stir. Each story unfolds in three small moments. There are no timers or scores, and you can always try again.
+The covers hold still until you step inside. Then a lamp glows, a record turns, and the room begins to stir. Each story unfolds through a few small puzzles to solve by hand: swap the strips of a rain-blown sketch, sew a patch on a raincoat or play a tune on leaf chimes. There are no timers or scores, and you can always try again.
+
+Can't decide? **Spin for Tonight** picks a story for you. On a touch screen, swipe to turn the bookshelf's pages. And when a story ends, you can leave a heart or a little note for tomorrow.
 
 The web edition pairs handcrafted SVG illustrations with HTML, CSS, JavaScript and music made in the browser with the Web Audio API. Play with touch, a mouse or a keyboard. No account or installation needed.
 
